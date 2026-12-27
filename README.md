@@ -15,7 +15,11 @@
 
 <p align="center">No install and no sign-up. Best in Chrome or Edge on a computer with a good graphics card.</p>
 
-<!-- VIDEO -->
+
+
+https://github.com/user-attachments/assets/f230970d-5d74-4272-98b0-ccb965c97377
+
+
 
 <p align="center">A 96-second tour. <a href="../../releases/latest">Full quality, 1080p</a></p>
 
